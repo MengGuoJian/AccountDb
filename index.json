@@ -1,5 +1,5 @@
 {
- "updated_at": 1796299968,
+ "updated_at": 1796393610,
  "players": [
   {
    "file": "players/33f2bf48c3f432ce.db.enc",
@@ -11,13 +11,13 @@
    "file": "players/14fd2895e508695f.db.enc",
    "phone_hash": "14fd2895e508695f",
    "expires_at": 1796386356,
-   "version": 2
+   "version": 3
   },
   {
    "file": "players/15ce2546c2e13405.db.enc",
    "phone_hash": "15ce2546c2e13405",
-   "expires_at": 1796287267,
-   "version": 15
+   "expires_at": 1798985603,
+   "version": 16
   }
  ]
 }
